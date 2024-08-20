@@ -46,16 +46,6 @@
   <img style="height: auto; width: 45%; border-radius: 10px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DannielLima&hide=HTML&langs_count=8&layout=compact&theme=radical" alt="Top Languages" />
 </div>
 
-<hr style="border: 1px solid #e6e6e6;"/>
-
-<h2 align="center">🌟 Featured Projects</h2>
-<p align="center">Check out some of my highlighted projects below:</p>
-<div align="center" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-  <a href="https://github.com/DannielLima/Caca-CNPJ" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Caça%20CNPJ-333333?style=for-the-badge&logo=github&labelColor=0e76a8" style="margin: 5px; background: linear-gradient(120deg, #fccb90 0%, #d57eeb 100%); border-radius: 10px; padding: 10px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);" alt="Project Badge"/>
-  </a>
-</div>
-
 <br/><br/>
 
 <hr style="border: 1px solid #e6e6e6;"/>
