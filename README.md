@@ -32,13 +32,6 @@
 
 <hr style="border: 1px solid #e6e6e6;"/>
 
-<h2 align="center">🐍 My Contributions</h2>
-<div align="center">
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/DannielLima/DannielLima/output/github-contribution-grid-snake.svg" style="margin-bottom: 20px; border-radius: 10px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);" />
-</div>
-
-<hr style="border: 1px solid #e6e6e6;"/>
-
 <h2 align="center">⚡ Stats & Activity</h2>
 
 <div align="center" dir="auto" style="display: flex; flex-direction: row; justify-content: center; gap: 20px; flex-wrap: wrap;">
