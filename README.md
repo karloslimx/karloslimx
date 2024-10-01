@@ -5,7 +5,7 @@
 </div>
 
 <div style="display: inline_block"><br>
-  <img src="https://skillicons.dev/icons?i=nuxtjs,vue,typescript,mongodb,tailwind,python,js,html,css" alt="Tech Stack" style="padding: 10px; background: linear-gradient(120deg, #f093fb 0%, #f5576c 100%); border-radius: 10px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);" />
+  <img src="https://skillicons.dev/icons?i=nuxtjs,vue,typescript,mongodb,tailwind,php,js,html,css" alt="Tech Stack" style="padding: 10px; background: linear-gradient(120deg, #f093fb 0%, #f5576c 100%); border-radius: 10px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);" />
   <img align="right" height="150" style="border-radius:50px;" src="https://media.giphy.com/media/3oz8xsaLjLVqVXr3tS/giphy.gif">
 </div>
 
