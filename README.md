@@ -12,10 +12,6 @@
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=30363d&height=1" width="28%" alt="" />
-
-<br><br>
-
 <sub>SELECTED WORK</sub>
 
 <br><br>
@@ -36,10 +32,6 @@
 <a href="https://github.com/karloslimx?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES_%E2%86%92-0d1117?style=flat-square&labelColor=0d1117&color=30363d" alt="Explore all repositories" />
 </a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=30363d&height=1" width="28%" alt="" />
 
 <br><br>
 
